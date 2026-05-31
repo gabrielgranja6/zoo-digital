@@ -152,7 +152,7 @@ public class ZooDigitalApp {
     private static void listarTodosAnimais() {
         System.out.println("═══ TODOS OS ANIMAIS ═══");
         if (animais.isEmpty()) {
-            System.out.println("Nenhum animal cadastrado ainda.\n");
+            System.out.println("Nenhum animal cadastrado ainda, cadastre um animal válido primeiro..\n");
             return;
         }
 
