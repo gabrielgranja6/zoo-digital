@@ -11,7 +11,7 @@
     <packaging>jar</packaging>
 
     <name>Zoo Digital</name>
-    <description>Sistema de cadastro e consulta de animais - Atividade POO / Organização e Abstração na Programação</description>
+    <description>Sistema de cadastro e consulta de animais (zoo digital) - Atividade POO / Organização e Abstração na Programação</description>
 
     <properties>
         <maven.compiler.source>17</maven.compiler.source>

@@ -1,4 +1,5 @@
 # Zoo Digital — Atividade POO Java
+# Organização e Abstração na Programação
 
 Projeto Maven de cadastro e consulta de animais via CLI.
 
